@@ -15,364 +15,376 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@takec02_202609">
 <link rel="canonical" href="https://takec02.com/">
-<meta name="theme-color" content="#0b0b0d">
+<meta name="theme-color" content="#000000">
 <title>takec02 — つくったもの</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<main class="wrap">
-
-  <nav class="topbar">
-    <span class="brand"><span class="dot"></span>takec02</span>
-    <span class="sns">
-      <a href="https://x.com/takec02_202609" target="_blank" rel="noopener">X ↗</a>
-      <a href="https://www.instagram.com/takec_02/" target="_blank" rel="noopener">Instagram ↗</a>
-      <a href="https://www.threads.com/@takec_02" target="_blank" rel="noopener">Threads ↗</a>
-      <a href="https://www.tiktok.com/@ikoh7220" target="_blank" rel="noopener">TikTok ↗</a>
-      <a href="https://www.youtube.com/@ikoh_click" target="_blank" rel="noopener">YouTube ↗</a>
-    </span>
-  </nav>
-
-  <header class="hero">
+<header class="top">
+  <div class="title">
     <h1>つくったもの</h1>
-    <div class="hero-sub">
-      <p>ひとりで、iOS アプリと Web サービスをつくっています。</p>
-      <div class="stats">
-        <span><b id="count-live">--</b>公開中</span>
-        <span><b id="count-soon">--</b>準備中</span>
-      </div>
-    </div>
-  </header>
-
-  <div class="filters" role="tablist" aria-label="絞り込み">
-    <button class="chip is-active" data-filter="all">すべて</button>
-    <button class="chip" data-filter="live">公開中</button>
-    <button class="chip" data-filter="soon">準備中</button>
+    <p>ひとりで、iOS アプリと Web サービスをつくっています。</p>
   </div>
-
+  <div class="filters" role="group" aria-label="絞り込み">
+    <button type="button" data-filter="all" aria-pressed="true"><b></b>すべて</button>
+    <button type="button" data-filter="live" aria-pressed="false"><b></b>公開中</button>
+    <button type="button" data-filter="soon" aria-pressed="false"><b></b>準備中</button>
+  </div>
   <nav class="jump" aria-label="グループへ移動">
-    <a href="#life">おでかけ・くらし</a>
-    <a href="#game">ゲーム</a>
-    <a href="#study">資格の勉強</a>
-    <a href="#history">歴史をAIに聞く</a>
-    <a href="#tools">仕事・道具</a>
+      <a href="#life">おでかけ・くらし</a>
+      <a href="#game">ゲーム</a>
+      <a href="#study">資格の勉強</a>
+      <a href="#history">歴史をAIに聞く</a>
+      <a href="#tools">仕事・道具</a>
   </nav>
+  <div class="sns">
+    <a href="https://x.com/takec02_202609" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>X</a>
+    <a href="https://www.instagram.com/takec_02/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a>
+    <a href="https://www.threads.com/@takec_02" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>Threads</a>
+    <a href="https://www.tiktok.com/@ikoh7220" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a>
+    <a href="https://www.youtube.com/@ikoh_click" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</a>
+  </div>
+</header>
 
-  <!--
-    ▼ 作品を追加するときは、合うグループ（<section class="group">）の中に
-      <article> を 1 つコピーして書き換えるだけ。
-      data-status   : live（公開中） / soon（準備中）
-      --g           : 上部グラデーション
-      --num         : 番号の色（背景が暗いときは明るい色に）
-      番号と件数は自動で振られます。
-  -->
-  <div id="works">
+<!--
+  ▼ 作品を追加するときは、合うグループ（<section class="group">）の中に
+    <article class="app"> を 1 つコピーして書き換えるだけ。左の名前の一覧と件数は自動で作られます。
+    data-status : live（公開中） / soon（準備中）
+    --bg        : 選んだときの背景の色（アイコンの色に合わせた、べた塗り1色）
+    --fg        : その上の文字の色。#111111 か #ffffff の、読みやすいほう
+    .shots      : アプリの画面。shots/<名前>-1.webp から順に（600×1300）。無ければ空のままで、アイコンが大きく出ます
+-->
+<main id="works">
 
   <section class="group" id="life" aria-labelledby="life-title">
-    <h2 class="group-title" id="life-title">おでかけ・くらし</h2>
-    <div class="grid">
+    <h2 id="life-title">おでかけ・くらし</h2>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(145deg,#ffd23f 0%,#7fb6d9 50%,#1a7fd9 100%)">
-      <div class="card-top">
-        <img class="icon free" src="icons/ikoh.png" alt="ikoh" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://ikoh.click" target="_blank" rel="noopener">ikoh</a><small>イコー</small></h3>
-        <p>遊びや旅行をプランで登録・紹介するサービス。</p>
-        <p class="meta"><a href="https://ikoh.click" target="_blank" rel="noopener">ikoh.click ↗</a><a href="https://apps.apple.com/jp/app/id6851979736" target="_blank" rel="noopener">App Store ↗</a><a href="https://www.tiktok.com/@ikoh7220" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.youtube.com/@ikoh_click" target="_blank" rel="noopener">YouTube ↗</a>iPhone・Web</p>
+    <article class="app" data-status="live" style="--bg:#ffd23f;--fg:#111111">
+      <img class="icon" src="icons/ikoh.png" alt="ikoh" width="512" height="512">
+      <h3>ikoh<small>イコー</small></h3>
+      <p>遊びや旅行をプランで登録・紹介するサービス。</p>
+      <p class="meta"><a href="https://ikoh.click" target="_blank" rel="noopener">ikoh.click ↗</a><a href="https://apps.apple.com/jp/app/id6851979736" target="_blank" rel="noopener">App Store ↗</a><a href="https://www.tiktok.com/@ikoh7220" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.youtube.com/@ikoh_click" target="_blank" rel="noopener">YouTube ↗</a>iPhone・Web</p>
+      <div class="shots">
+        <img src="shots/ikoh-1.webp" alt="ikohの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/ikoh-2.webp" alt="ikohの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/ikoh-3.webp" alt="ikohの画面3" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(165deg,#f7efe0 0%,#fbe0c8 55%,#e8c67c 100%)">
-      <div class="card-top">
-        <img class="icon" src="icons/toriyomi.png" alt="とりよみ家計簿" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3>とりよみ家計簿</h3>
-        <p>レシートを撮るだけで品物ごとに分けて記録する、どこにも送らない家計簿。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6836574833" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#f7b9a6 0%,#e96b5b 55%,#c44a3c 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/tabinoe.png" alt="タビノエ" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3>タビノエ</h3>
-        <p>旅の写真から、行った場所もあの味も、ぜんぶ思い出せる記録をつくる。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6827061056" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+    <article class="app" data-status="live" style="--bg:#e8c67c;--fg:#111111">
+      <img class="icon" src="icons/toriyomi.png" alt="とりよみ家計簿" width="512" height="512">
+      <h3>とりよみ家計簿</h3>
+      <p>レシートを撮るだけで品物ごとに分けて記録する、どこにも送らない家計簿。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6836574833" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/toriyomi-1.webp" alt="とりよみ家計簿の画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-2.webp" alt="とりよみ家計簿の画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-3.webp" alt="とりよみ家計簿の画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-4.webp" alt="とりよみ家計簿の画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-5.webp" alt="とりよみ家計簿の画面5" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(165deg,#ede3d6 0%,#a27b57 55%,#22395a 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/mokuhyo.png" alt="タマの願い事" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6844059426" target="_blank" rel="noopener">タマの願い事</a></h3>
-        <p>声で言った目標を、AIが期限で割って毎日やることにする。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6844059426" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(165deg,#8fdce4 0%,#1a2c5c 55%,#0a1430 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/kyorikura.png" alt="キョリクラ" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6844501528" target="_blank" rel="noopener">キョリクラ</a></h3>
-        <p>旅先の距離を、よく知っている街の駅で言いかえる。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6844501528" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad</p>
+    <article class="app" data-status="live" style="--bg:#e96b5b;--fg:#111111">
+      <img class="icon" src="icons/tabinoe.png" alt="タビノエ" width="512" height="512">
+      <h3>タビノエ</h3>
+      <p>旅の写真から、行った場所もあの味も、ぜんぶ思い出せる記録をつくる。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6827061056" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/tabinoe-1.webp" alt="タビノエの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/tabinoe-2.webp" alt="タビノエの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/tabinoe-3.webp" alt="タビノエの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/tabinoe-4.webp" alt="タビノエの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/tabinoe-5.webp" alt="タビノエの画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/tabinoe-6.webp" alt="タビノエの画面6" width="600" height="1300" loading="lazy">
+        <img src="shots/tabinoe-7.webp" alt="タビノエの画面7" width="600" height="1300" loading="lazy">
+        <img src="shots/tabinoe-8.webp" alt="タビノエの画面8" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="soon" style="--g:linear-gradient(165deg,#f3efe6 0%,#4a7fb0 55%,#1e2b3e 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/worldwalk.png" alt="WorldWalk" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3>WorldWalk</h3>
-        <p>Wi-Fiがなくても、海外の街で道順も名所の案内も会話の翻訳も使える。</p>
-        <p class="meta">iPhone　近日公開予定</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="soon" style="--g:linear-gradient(165deg,#f4f1e8 0%,#bc002d 55%,#1d2d3d 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/japanwalk.png" alt="JapanWalk" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3>JapanWalk</h3>
-        <p>Wi-Fiなしで、日本を歩く。</p>
-        <p class="meta">iPhone　近日公開予定</p>
+    <article class="app" data-status="live" style="--bg:#a27b57;--fg:#111111">
+      <img class="icon" src="icons/mokuhyo.png" alt="タマの願い事" width="512" height="512">
+      <h3>タマの願い事</h3>
+      <p>声で言った目標を、AIが期限で割って毎日やることにする。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6844059426" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/mokuhyo-1.webp" alt="タマの願い事の画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/mokuhyo-2.webp" alt="タマの願い事の画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/mokuhyo-3.webp" alt="タマの願い事の画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/mokuhyo-4.webp" alt="タマの願い事の画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/mokuhyo-5.webp" alt="タマの願い事の画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/mokuhyo-6.webp" alt="タマの願い事の画面6" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    </div>
+    <article class="app" data-status="live" style="--bg:#8fdce4;--fg:#111111">
+      <img class="icon" src="icons/kyorikura.png" alt="キョリクラ" width="512" height="512">
+      <h3>キョリクラ</h3>
+      <p>旅先の距離を、よく知っている街の駅で言いかえる。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6844501528" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad</p>
+      <div class="shots">
+        <img src="shots/kyorikura-1.webp" alt="キョリクラの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/kyorikura-2.webp" alt="キョリクラの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/kyorikura-3.webp" alt="キョリクラの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/kyorikura-4.webp" alt="キョリクラの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/kyorikura-5.webp" alt="キョリクラの画面5" width="600" height="1300" loading="lazy">
+      </div>
+    </article>
+
+    <article class="app" data-status="soon" style="--bg:#5a90c2;--fg:#111111">
+      <img class="icon" src="icons/worldwalk.png" alt="WorldWalk" width="512" height="512">
+      <h3>WorldWalk</h3>
+      <p>Wi-Fiがなくても、海外の街で道順も名所の案内も会話の翻訳も使える。</p>
+      <p class="meta">iPhone　近日公開予定</p>
+      <div class="shots"></div>
+    </article>
+
+    <article class="app" data-status="soon" style="--bg:#bc002d;--fg:#ffffff">
+      <img class="icon" src="icons/japanwalk.png" alt="JapanWalk" width="512" height="512">
+      <h3>JapanWalk</h3>
+      <p>Wi-Fiなしで、日本を歩く。</p>
+      <p class="meta">iPhone　近日公開予定</p>
+      <div class="shots"></div>
+    </article>
   </section>
 
   <section class="group" id="game" aria-labelledby="game-title">
-    <h2 class="group-title" id="game-title">ゲーム</h2>
-    <div class="grid">
+    <h2 id="game-title">ゲーム</h2>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(165deg,#a8d8f0 0%,#cfe3ea 55%,#f3ecdc 100%)">
-      <div class="card-top">
-        <img class="icon" src="icons/toriyomi-puzzle.png" alt="とりよみパズル" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3>とりよみパズル</h3>
-        <p>実を枝に押し込んで鳥を呼び、同じ色を5羽並べて飛ばす、急かさないパズル。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6841232691" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad</p>
+    <article class="app" data-status="live" style="--bg:#a8d8f0;--fg:#111111">
+      <img class="icon" src="icons/toriyomi-puzzle.png" alt="とりよみパズル" width="512" height="512">
+      <h3>とりよみパズル</h3>
+      <p>実を枝に押し込んで鳥を呼び、同じ色を5羽並べて飛ばす、急かさないパズル。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6841232691" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad</p>
+      <div class="shots">
+        <img src="shots/toriyomi-puzzle-1.webp" alt="とりよみパズルの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-puzzle-2.webp" alt="とりよみパズルの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-puzzle-3.webp" alt="とりよみパズルの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-puzzle-4.webp" alt="とりよみパズルの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/toriyomi-puzzle-5.webp" alt="とりよみパズルの画面5" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="soon" style="--g:linear-gradient(160deg,#ffb347 0%,#c4501e 50%,#1c140f 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/kajishi.png" alt="鍛冶師" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3>鍛冶師</h3>
-        <p>打った武器を冒険者に託し、魔王の城まで届かせる。</p>
-        <p class="meta">iPhone　近日公開予定</p>
-      </div>
+    <article class="app" data-status="soon" style="--bg:#ffb347;--fg:#111111">
+      <img class="icon" src="icons/kajishi.png" alt="鍛冶師" width="512" height="512">
+      <h3>鍛冶師</h3>
+      <p>打った武器を冒険者に託し、魔王の城まで届かせる。</p>
+      <p class="meta">iPhone　近日公開予定</p>
+      <div class="shots"></div>
     </article>
-
-    </div>
   </section>
 
   <section class="group" id="study" aria-labelledby="study-title">
-    <h2 class="group-title" id="study-title">資格の勉強</h2>
-    <div class="grid">
+    <h2 id="study-title">資格の勉強</h2>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#5b8def 0%,#2f4c8a 55%,#171c2c 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon outlined" src="icons/oyostudy.png" alt="応用情報AIサポート" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6809071723" target="_blank" rel="noopener">応用情報AIサポート</a></h3>
-        <p>過去問800問、午後の記述式もAIが採点。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6809071723" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+    <article class="app" data-status="live" style="--bg:#5b8def;--fg:#111111">
+      <img class="icon" src="icons/oyostudy.png" alt="応用情報AIサポート" width="512" height="512">
+      <h3>応用情報AIサポート</h3>
+      <p>過去問800問、午後の記述式もAIが採点。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6809071723" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/oyostudy-1.webp" alt="応用情報AIサポートの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/oyostudy-2.webp" alt="応用情報AIサポートの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/oyostudy-3.webp" alt="応用情報AIサポートの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/oyostudy-4.webp" alt="応用情報AIサポートの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/oyostudy-5.webp" alt="応用情報AIサポートの画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/oyostudy-6.webp" alt="応用情報AIサポートの画面6" width="600" height="1300" loading="lazy">
+        <img src="shots/oyostudy-7.webp" alt="応用情報AIサポートの画面7" width="600" height="1300" loading="lazy">
+        <img src="shots/oyostudy-8.webp" alt="応用情報AIサポートの画面8" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#f08a3c 0%,#9a4f22 55%,#2a1a12 100%)">
-      <div class="card-top">
-        <img class="icon outlined" src="icons/kihon.png" alt="基本情報AIサポート" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6814765391" target="_blank" rel="noopener">基本情報AIサポート</a></h3>
-        <p>科目A720問、科目Bの擬似言語もAIが解説。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6814765391" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#6ec1ee 0%,#2f5f86 55%,#14161a 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/scstudy.png" alt="セキスペAI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6841740041" target="_blank" rel="noopener">セキスペAI</a><small>情報処理安全確保支援士</small></h3>
-        <p>科目A-2 200問、科目Bの記述式もAIが採点。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6841740041" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+    <article class="app" data-status="live" style="--bg:#f08a3c;--fg:#111111">
+      <img class="icon" src="icons/kihon.png" alt="基本情報AIサポート" width="512" height="512">
+      <h3>基本情報AIサポート</h3>
+      <p>科目A720問、科目Bの擬似言語もAIが解説。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6814765391" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/kihon-1.webp" alt="基本情報AIサポートの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/kihon-2.webp" alt="基本情報AIサポートの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/kihon-3.webp" alt="基本情報AIサポートの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/kihon-4.webp" alt="基本情報AIサポートの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/kihon-5.webp" alt="基本情報AIサポートの画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/kihon-6.webp" alt="基本情報AIサポートの画面6" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#f3a6c8 0%,#c4307a 55%,#2e0f20 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/ipstudy.png" alt="iパスAI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6843525448" target="_blank" rel="noopener">iパスAI</a><small>ITパスポート</small></h3>
-        <p>公開問題600問を5問ずつ。全問に解説、用語集は1,041語。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6843525448" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#8fe3bd 0%,#2a8a62 55%,#14161a 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/fdestudy.png" alt="FDE対策AI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6847391792" target="_blank" rel="noopener">FDE対策AI</a><small>FDE検定レベル1</small></h3>
-        <p>非公式の練習問題830問を5問ずつ。全問に解説、用語集は318語。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6847391792" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+    <article class="app" data-status="live" style="--bg:#6ec1ee;--fg:#111111">
+      <img class="icon" src="icons/scstudy.png" alt="セキスペAI" width="512" height="512">
+      <h3>セキスペAI<small>情報処理安全確保支援士</small></h3>
+      <p>科目A-2 200問、科目Bの記述式もAIが採点。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6841740041" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/scstudy-1.webp" alt="セキスペAIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/scstudy-2.webp" alt="セキスペAIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/scstudy-3.webp" alt="セキスペAIの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/scstudy-4.webp" alt="セキスペAIの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/scstudy-5.webp" alt="セキスペAIの画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/scstudy-6.webp" alt="セキスペAIの画面6" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#c3aef5 0%,#6b4bb8 55%,#1a1426 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/sgstudy.png" alt="SG対策AI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6849727641" target="_blank" rel="noopener">SG対策AI</a><small>情報セキュリティマネジメント</small></h3>
-        <p>科目A449問を5問ずつ。全問に解説、用語集は784語。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6849727641" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+    <article class="app" data-status="live" style="--bg:#c4307a;--fg:#ffffff">
+      <img class="icon" src="icons/ipstudy.png" alt="iパスAI" width="512" height="512">
+      <h3>iパスAI<small>ITパスポート</small></h3>
+      <p>公開問題600問を5問ずつ。全問に解説、用語集は1,041語。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6843525448" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/ipstudy-1.webp" alt="iパスAIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/ipstudy-2.webp" alt="iパスAIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/ipstudy-3.webp" alt="iパスAIの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/ipstudy-4.webp" alt="iパスAIの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/ipstudy-5.webp" alt="iパスAIの画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/ipstudy-6.webp" alt="iパスAIの画面6" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    </div>
+    <article class="app" data-status="live" style="--bg:#1f7a54;--fg:#ffffff">
+      <img class="icon" src="icons/fdestudy.png" alt="FDE対策AI" width="512" height="512">
+      <h3>FDE対策AI<small>FDE検定レベル1</small></h3>
+      <p>非公式の練習問題830問を5問ずつ。全問に解説、用語集は318語。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6847391792" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/fdestudy-1.webp" alt="FDE対策AIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/fdestudy-2.webp" alt="FDE対策AIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/fdestudy-3.webp" alt="FDE対策AIの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/fdestudy-4.webp" alt="FDE対策AIの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/fdestudy-5.webp" alt="FDE対策AIの画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/fdestudy-6.webp" alt="FDE対策AIの画面6" width="600" height="1300" loading="lazy">
+      </div>
+    </article>
+
+    <article class="app" data-status="live" style="--bg:#6b4bb8;--fg:#ffffff">
+      <img class="icon" src="icons/sgstudy.png" alt="SG対策AI" width="512" height="512">
+      <h3>SG対策AI<small>情報セキュリティマネジメント</small></h3>
+      <p>科目A449問を5問ずつ。全問に解説、用語集は784語。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6849727641" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/sgstudy-1.webp" alt="SG対策AIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/sgstudy-2.webp" alt="SG対策AIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/sgstudy-3.webp" alt="SG対策AIの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/sgstudy-4.webp" alt="SG対策AIの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/sgstudy-5.webp" alt="SG対策AIの画面5" width="600" height="1300" loading="lazy">
+        <img src="shots/sgstudy-6.webp" alt="SG対策AIの画面6" width="600" height="1300" loading="lazy">
+      </div>
+    </article>
   </section>
 
   <section class="group" id="history" aria-labelledby="history-title">
-    <h2 class="group-title" id="history-title">歴史をAIに聞く</h2>
-    <div class="grid">
+    <h2 id="history-title">歴史をAIに聞く</h2>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(170deg,#1b2650 0%,#6a4a5a 55%,#e3a45a 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/odyssey.png" alt="オデュッセイアAI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6815578835" target="_blank" rel="noopener">オデュッセイアAI</a></h3>
-        <p>オデュッセイアとギリシャ神話を、iPhoneの中のAIに聞ける。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6815578835" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
+    <article class="app" data-status="live" style="--bg:#e3a45a;--fg:#111111">
+      <img class="icon" src="icons/odyssey.png" alt="オデュッセイアAI" width="512" height="512">
+      <h3>オデュッセイアAI</h3>
+      <p>オデュッセイアとギリシャ神話を、iPhoneの中のAIに聞ける。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6815578835" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
+      <div class="shots">
+        <img src="shots/odyssey-1.webp" alt="オデュッセイアAIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/odyssey-2.webp" alt="オデュッセイアAIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/odyssey-3.webp" alt="オデュッセイアAIの画面3" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(170deg,#1c2a52 0%,#5a4f55 50%,#e0a24c 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/hidenaga.png" alt="豊臣秀長AI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6815673288" target="_blank" rel="noopener">豊臣秀長AI</a></h3>
-        <p>秀吉の弟・豊臣秀長の生涯を、iPhoneの中のAIに聞ける。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6815673288" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(170deg,#0f1529 0%,#1e2a48 55%,#e9edf5 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/chushingura.png" alt="忠臣蔵AI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6818746864" target="_blank" rel="noopener">忠臣蔵AI</a></h3>
-        <p>赤穂事件の史実と、芝居「忠臣蔵」の違いを、iPhoneの中のAIに聞ける。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6818746864" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
+    <article class="app" data-status="live" style="--bg:#e0a24c;--fg:#111111">
+      <img class="icon" src="icons/hidenaga.png" alt="豊臣秀長AI" width="512" height="512">
+      <h3>豊臣秀長AI</h3>
+      <p>秀吉の弟・豊臣秀長の生涯を、iPhoneの中のAIに聞ける。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6815673288" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
+      <div class="shots">
+        <img src="shots/hidenaga-1.webp" alt="豊臣秀長AIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/hidenaga-2.webp" alt="豊臣秀長AIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/hidenaga-3.webp" alt="豊臣秀長AIの画面3" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(170deg,#1a2744 0%,#7a5a5e 50%,#e39a6a 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/oguri.png" alt="小栗忠順AI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6818902422" target="_blank" rel="noopener">小栗忠順AI</a></h3>
-        <p>幕末の幕臣・小栗上野介の生涯を、iPhoneの中のAIに聞ける。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6818902422" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
+    <article class="app" data-status="live" style="--bg:#1e2a48;--fg:#ffffff">
+      <img class="icon" src="icons/chushingura.png" alt="忠臣蔵AI" width="512" height="512">
+      <h3>忠臣蔵AI</h3>
+      <p>赤穂事件の史実と、芝居「忠臣蔵」の違いを、iPhoneの中のAIに聞ける。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6818746864" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
+      <div class="shots">
+        <img src="shots/chushingura-1.webp" alt="忠臣蔵AIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/chushingura-2.webp" alt="忠臣蔵AIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/chushingura-3.webp" alt="忠臣蔵AIの画面3" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    </div>
+    <article class="app" data-status="live" style="--bg:#e39a6a;--fg:#111111">
+      <img class="icon" src="icons/oguri.png" alt="小栗忠順AI" width="512" height="512">
+      <h3>小栗忠順AI</h3>
+      <p>幕末の幕臣・小栗上野介の生涯を、iPhoneの中のAIに聞ける。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6818902422" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
+      <div class="shots">
+        <img src="shots/oguri-1.webp" alt="小栗忠順AIの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/oguri-2.webp" alt="小栗忠順AIの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/oguri-3.webp" alt="小栗忠順AIの画面3" width="600" height="1300" loading="lazy">
+      </div>
+    </article>
   </section>
 
   <section class="group" id="tools" aria-labelledby="tools-title">
-    <h2 class="group-title" id="tools-title">仕事・道具</h2>
-    <div class="grid">
+    <h2 id="tools-title">仕事・道具</h2>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(145deg,#d8d6cf 0%,#bccadd 35%,#4a78b8 100%)">
-      <div class="card-top">
-        <img class="icon" src="icons/yuhitsu.png" alt="右筆～AIメールソフト" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6799386029" target="_blank" rel="noopener">右筆～AIメールソフト</a><small>ゆうひつ</small></h3>
-        <p>AIが先に読んで、必要なメールだけを届ける。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6799386029" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad・Mac</p>
+    <article class="app" data-status="live" style="--bg:#4171b2;--fg:#ffffff">
+      <img class="icon" src="icons/yuhitsu.png" alt="右筆～AIメールソフト" width="512" height="512">
+      <h3>右筆～AIメールソフト<small>ゆうひつ</small></h3>
+      <p>AIが先に読んで、必要なメールだけを届ける。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6799386029" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad・Mac</p>
+      <div class="shots">
+        <img src="shots/yuhitsu-1.webp" alt="右筆～AIメールソフトの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/yuhitsu-2.webp" alt="右筆～AIメールソフトの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/yuhitsu-3.webp" alt="右筆～AIメールソフトの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/yuhitsu-4.webp" alt="右筆～AIメールソフトの画面4" width="600" height="1300" loading="lazy">
+        <img src="shots/yuhitsu-5.webp" alt="右筆～AIメールソフトの画面5" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(145deg,#6fa5dc 0%,#a6bdd4 55%,#d3d5d6 100%)">
-      <div class="card-top">
-        <img class="icon" src="icons/autask.png" alt="オータスク" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://apps.apple.com/jp/app/id6804318885" target="_blank" rel="noopener">オータスク</a></h3>
-        <p>登録したタスクが、Googleカレンダーに自動で入る。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6804318885" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(145deg,#4fc8f0 0%,#3a8fc4 50%,#2a5d8f 100%)">
-      <div class="card-top">
-        <img class="icon free" src="icons/ai-agent.png" alt="AIエージェント" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://github.com/takec02/ai-agent-mac" target="_blank" rel="noopener">AIエージェント</a></h3>
-        <p>名前を呼ぶと応える、Macに常駐する音声AI。会話もMacの操作も検索もこなす。</p>
-        <p class="meta"><a href="https://github.com/takec02/ai-agent-mac" target="_blank" rel="noopener">GitHub ↗</a>ソース公開・MIT</p>
+    <article class="app" data-status="live" style="--bg:#6fa5dc;--fg:#111111">
+      <img class="icon" src="icons/autask.png" alt="オータスク" width="512" height="512">
+      <h3>オータスク</h3>
+      <p>登録したタスクが、Googleカレンダーに自動で入る。</p>
+      <p class="meta"><a href="https://apps.apple.com/jp/app/id6804318885" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      <div class="shots">
+        <img src="shots/autask-1.webp" alt="オータスクの画面1" width="600" height="1300" loading="lazy">
+        <img src="shots/autask-2.webp" alt="オータスクの画面2" width="600" height="1300" loading="lazy">
+        <img src="shots/autask-3.webp" alt="オータスクの画面3" width="600" height="1300" loading="lazy">
+        <img src="shots/autask-4.webp" alt="オータスクの画面4" width="600" height="1300" loading="lazy">
       </div>
     </article>
 
-    <article class="card" data-status="live" style="--g:linear-gradient(145deg,#5ee0b5 0%,#2a9d8a 50%,#0f4a47 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon free" src="icons/secscan.png" alt="secscan" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h3><a href="https://github.com/takec02/secscan" target="_blank" rel="noopener">secscan</a></h3>
-        <p>自分のサイトとアプリの穴を点検して、そのまま渡せる報告書にする。</p>
-        <p class="meta"><a href="https://github.com/takec02/secscan" target="_blank" rel="noopener">GitHub ↗</a>ソース公開・MIT／Mac・Windows</p>
-      </div>
+    <article class="app" data-status="live" style="--bg:#4fc8f0;--fg:#111111">
+      <img class="icon" src="icons/ai-agent.png" alt="AIエージェント" width="512" height="512">
+      <h3>AIエージェント</h3>
+      <p>名前を呼ぶと応える、Macに常駐する音声AI。会話もMacの操作も検索もこなす。</p>
+      <p class="meta"><a href="https://github.com/takec02/ai-agent-mac" target="_blank" rel="noopener">GitHub ↗</a>ソース公開・MIT</p>
+      <div class="shots"></div>
     </article>
 
-    </div>
+    <article class="app" data-status="live" style="--bg:#5ee0b5;--fg:#111111">
+      <img class="icon" src="icons/secscan.png" alt="secscan" width="512" height="512">
+      <h3>secscan</h3>
+      <p>自分のサイトとアプリの穴を点検して、そのまま渡せる報告書にする。</p>
+      <p class="meta"><a href="https://github.com/takec02/secscan" target="_blank" rel="noopener">GitHub ↗</a>ソース公開・MIT／Mac・Windows</p>
+      <div class="shots"></div>
+    </article>
   </section>
 
-  </div>
-
-  <footer class="footer">
-    <span class="sign">takec02</span>
-    <span class="pills">
-      <a class="pill" href="https://x.com/takec02_202609" target="_blank" rel="noopener">X @takec02_202609 ↗</a>
-      <a class="pill" href="https://www.instagram.com/takec_02/" target="_blank" rel="noopener">Instagram @takec_02 ↗</a>
-      <a class="pill" href="https://www.threads.com/@takec_02" target="_blank" rel="noopener">Threads @takec_02 ↗</a>
-      <a class="pill" href="https://www.tiktok.com/@ikoh7220" target="_blank" rel="noopener">TikTok @ikoh7220 ↗</a>
-      <a class="pill" href="https://www.youtube.com/@ikoh_click" target="_blank" rel="noopener">YouTube @ikoh_click ↗</a>
-    </span>
-  </footer>
-
 </main>
-<script src="main.js?v=2"></script>
+
+<footer class="footer">
+  <span class="sign">takec02</span>
+  <div class="sns">
+    <a href="https://x.com/takec02_202609" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>X</a>
+    <a href="https://www.instagram.com/takec_02/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a>
+    <a href="https://www.threads.com/@takec_02" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>Threads</a>
+    <a href="https://www.tiktok.com/@ikoh7220" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a>
+    <a href="https://www.youtube.com/@ikoh_click" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</a>
+  </div>
+</footer>
+
+<script src="main.js?v=3"></script>
 </body>
 </html>
