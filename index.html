@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main class="wrap">
@@ -53,21 +53,34 @@
     <button class="chip" data-filter="soon">準備中</button>
   </div>
 
+  <nav class="jump" aria-label="グループへ移動">
+    <a href="#life">おでかけ・くらし</a>
+    <a href="#game">ゲーム</a>
+    <a href="#study">資格の勉強</a>
+    <a href="#history">歴史をAIに聞く</a>
+    <a href="#tools">仕事・道具</a>
+  </nav>
+
   <!--
-    ▼ 作品を追加するときは <article> を 1 つコピーして書き換えるだけ。
+    ▼ 作品を追加するときは、合うグループ（<section class="group">）の中に
+      <article> を 1 つコピーして書き換えるだけ。
       data-status   : live（公開中） / soon（準備中）
       --g           : 上部グラデーション
       --num         : 番号の色（背景が暗いときは明るい色に）
-      番号は自動で振られます。
+      番号と件数は自動で振られます。
   -->
-  <section class="grid" id="works">
+  <div id="works">
+
+  <section class="group" id="life" aria-labelledby="life-title">
+    <h2 class="group-title" id="life-title">おでかけ・くらし</h2>
+    <div class="grid">
 
     <article class="card" data-status="live" style="--g:linear-gradient(145deg,#ffd23f 0%,#7fb6d9 50%,#1a7fd9 100%)">
       <div class="card-top">
         <img class="icon free" src="icons/ikoh.png" alt="ikoh" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://ikoh.click" target="_blank" rel="noopener">ikoh</a><small>イコー</small></h2>
+        <h3><a href="https://ikoh.click" target="_blank" rel="noopener">ikoh</a><small>イコー</small></h3>
         <p>遊びや旅行をプランで登録・紹介するサービス。</p>
         <p class="meta"><a href="https://ikoh.click" target="_blank" rel="noopener">ikoh.click ↗</a><a href="https://www.tiktok.com/@ikoh7220" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.youtube.com/@ikoh_click" target="_blank" rel="noopener">YouTube ↗</a></p>
       </div>
@@ -78,20 +91,9 @@
         <img class="icon" src="icons/toriyomi.png" alt="とりよみ家計簿" loading="lazy">
       </div>
       <div class="card-body">
-        <h2>とりよみ家計簿</h2>
+        <h3>とりよみ家計簿</h3>
         <p>レシートを撮るだけで品物ごとに分けて記録する、どこにも送らない家計簿。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6836574833" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(165deg,#a8d8f0 0%,#cfe3ea 55%,#f3ecdc 100%)">
-      <div class="card-top">
-        <img class="icon" src="icons/toriyomi-puzzle.png" alt="とりよみパズル" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h2>とりよみパズル</h2>
-        <p>実を枝に押し込んで鳥を呼び、同じ色を5羽並べて飛ばす、急かさないパズル。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6841232691" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad</p>
       </div>
     </article>
 
@@ -100,7 +102,7 @@
         <img class="icon" src="icons/tabinoe.png" alt="タビノエ" loading="lazy">
       </div>
       <div class="card-body">
-        <h2>タビノエ</h2>
+        <h3>タビノエ</h3>
         <p>旅の写真から、行った場所もあの味も、ぜんぶ思い出せる記録をつくる。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6827061056" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
       </div>
@@ -111,7 +113,7 @@
         <img class="icon" src="icons/mokuhyo.png" alt="タマの願い事" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6844059426" target="_blank" rel="noopener">タマの願い事</a></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6844059426" target="_blank" rel="noopener">タマの願い事</a></h3>
         <p>声で言った目標を、AIが期限で割って毎日やることにする。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6844059426" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
       </div>
@@ -122,75 +124,9 @@
         <img class="icon" src="icons/kyorikura.png" alt="キョリクラ" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6844501528" target="_blank" rel="noopener">キョリクラ</a></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6844501528" target="_blank" rel="noopener">キョリクラ</a></h3>
         <p>旅先の距離を、よく知っている街の駅で言いかえる。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6844501528" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#5b8def 0%,#2f4c8a 55%,#171c2c 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon outlined" src="icons/oyostudy.png" alt="応用情報AIサポート" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6809071723" target="_blank" rel="noopener">応用情報AIサポート</a></h2>
-        <p>過去問800問、午後の記述式もAIが採点。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6809071723" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#f08a3c 0%,#9a4f22 55%,#2a1a12 100%)">
-      <div class="card-top">
-        <img class="icon outlined" src="icons/kihon.png" alt="基本情報AIサポート" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6814765391" target="_blank" rel="noopener">基本情報AIサポート</a></h2>
-        <p>科目A720問、科目Bの擬似言語もAIが解説。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6814765391" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#6ec1ee 0%,#2f5f86 55%,#14161a 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/scstudy.png" alt="セキスペAI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6841740041" target="_blank" rel="noopener">セキスペAI</a><small>情報処理安全確保支援士</small></h2>
-        <p>科目A-2 200問、科目Bの記述式もAIが採点。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6841740041" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#f3a6c8 0%,#c4307a 55%,#2e0f20 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/ipstudy.png" alt="iパスAI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6843525448" target="_blank" rel="noopener">iパスAI</a><small>ITパスポート</small></h2>
-        <p>公開問題600問を5問ずつ。全問に解説、用語集は1,041語。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6843525448" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#8fe3bd 0%,#2a8a62 55%,#14161a 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/fdestudy.png" alt="FDE対策AI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6847391792" target="_blank" rel="noopener">FDE対策AI</a><small>FDE検定レベル1</small></h2>
-        <p>非公式の練習問題830問を5問ずつ。全問に解説、用語集は318語。</p>
-        <p class="meta"><a href="https://apps.apple.com/jp/app/id6847391792" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
-      </div>
-    </article>
-
-    <article class="card" data-status="soon" style="--g:linear-gradient(160deg,#c3aef5 0%,#6b4bb8 55%,#1a1426 100%);--num:rgba(255,255,255,.75)">
-      <div class="card-top">
-        <img class="icon" src="icons/sgstudy.png" alt="SG対策AI" loading="lazy">
-      </div>
-      <div class="card-body">
-        <h2>SG対策AI<small>情報セキュリティマネジメント</small></h2>
-        <p>科目A449問を5問ずつ。全問に解説、用語集は784語。</p>
-        <p class="meta">iPhone　近日公開予定</p>
       </div>
     </article>
 
@@ -199,7 +135,7 @@
         <img class="icon" src="icons/worldwalk.png" alt="WorldWalk" loading="lazy">
       </div>
       <div class="card-body">
-        <h2>WorldWalk</h2>
+        <h3>WorldWalk</h3>
         <p>Wi-Fiがなくても、海外の街で道順も名所の案内も会話の翻訳も使える。</p>
         <p class="meta">iPhone　近日公開予定</p>
       </div>
@@ -210,9 +146,27 @@
         <img class="icon" src="icons/japanwalk.png" alt="JapanWalk" loading="lazy">
       </div>
       <div class="card-body">
-        <h2>JapanWalk</h2>
+        <h3>JapanWalk</h3>
         <p>Wi-Fiなしで、日本を歩く。</p>
         <p class="meta">iPhone　近日公開予定</p>
+      </div>
+    </article>
+
+    </div>
+  </section>
+
+  <section class="group" id="game" aria-labelledby="game-title">
+    <h2 class="group-title" id="game-title">ゲーム</h2>
+    <div class="grid">
+
+    <article class="card" data-status="live" style="--g:linear-gradient(165deg,#a8d8f0 0%,#cfe3ea 55%,#f3ecdc 100%)">
+      <div class="card-top">
+        <img class="icon" src="icons/toriyomi-puzzle.png" alt="とりよみパズル" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>とりよみパズル</h3>
+        <p>実を枝に押し込んで鳥を呼び、同じ色を5羽並べて飛ばす、急かさないパズル。</p>
+        <p class="meta"><a href="https://apps.apple.com/jp/app/id6841232691" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad</p>
       </div>
     </article>
 
@@ -221,18 +175,98 @@
         <img class="icon" src="icons/kajishi.png" alt="鍛冶師" loading="lazy">
       </div>
       <div class="card-body">
-        <h2>鍛冶師</h2>
+        <h3>鍛冶師</h3>
         <p>打った武器を冒険者に託し、魔王の城まで届かせる。</p>
         <p class="meta">iPhone　近日公開予定</p>
       </div>
     </article>
+
+    </div>
+  </section>
+
+  <section class="group" id="study" aria-labelledby="study-title">
+    <h2 class="group-title" id="study-title">資格の勉強</h2>
+    <div class="grid">
+
+    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#5b8def 0%,#2f4c8a 55%,#171c2c 100%);--num:rgba(255,255,255,.75)">
+      <div class="card-top">
+        <img class="icon outlined" src="icons/oyostudy.png" alt="応用情報AIサポート" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3><a href="https://apps.apple.com/jp/app/id6809071723" target="_blank" rel="noopener">応用情報AIサポート</a></h3>
+        <p>過去問800問、午後の記述式もAIが採点。</p>
+        <p class="meta"><a href="https://apps.apple.com/jp/app/id6809071723" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      </div>
+    </article>
+
+    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#f08a3c 0%,#9a4f22 55%,#2a1a12 100%)">
+      <div class="card-top">
+        <img class="icon outlined" src="icons/kihon.png" alt="基本情報AIサポート" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3><a href="https://apps.apple.com/jp/app/id6814765391" target="_blank" rel="noopener">基本情報AIサポート</a></h3>
+        <p>科目A720問、科目Bの擬似言語もAIが解説。</p>
+        <p class="meta"><a href="https://apps.apple.com/jp/app/id6814765391" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      </div>
+    </article>
+
+    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#6ec1ee 0%,#2f5f86 55%,#14161a 100%);--num:rgba(255,255,255,.75)">
+      <div class="card-top">
+        <img class="icon" src="icons/scstudy.png" alt="セキスペAI" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3><a href="https://apps.apple.com/jp/app/id6841740041" target="_blank" rel="noopener">セキスペAI</a><small>情報処理安全確保支援士</small></h3>
+        <p>科目A-2 200問、科目Bの記述式もAIが採点。</p>
+        <p class="meta"><a href="https://apps.apple.com/jp/app/id6841740041" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      </div>
+    </article>
+
+    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#f3a6c8 0%,#c4307a 55%,#2e0f20 100%);--num:rgba(255,255,255,.75)">
+      <div class="card-top">
+        <img class="icon" src="icons/ipstudy.png" alt="iパスAI" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3><a href="https://apps.apple.com/jp/app/id6843525448" target="_blank" rel="noopener">iパスAI</a><small>ITパスポート</small></h3>
+        <p>公開問題600問を5問ずつ。全問に解説、用語集は1,041語。</p>
+        <p class="meta"><a href="https://apps.apple.com/jp/app/id6843525448" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      </div>
+    </article>
+
+    <article class="card" data-status="live" style="--g:linear-gradient(160deg,#8fe3bd 0%,#2a8a62 55%,#14161a 100%);--num:rgba(255,255,255,.75)">
+      <div class="card-top">
+        <img class="icon" src="icons/fdestudy.png" alt="FDE対策AI" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3><a href="https://apps.apple.com/jp/app/id6847391792" target="_blank" rel="noopener">FDE対策AI</a><small>FDE検定レベル1</small></h3>
+        <p>非公式の練習問題830問を5問ずつ。全問に解説、用語集は318語。</p>
+        <p class="meta"><a href="https://apps.apple.com/jp/app/id6847391792" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
+      </div>
+    </article>
+
+    <article class="card" data-status="soon" style="--g:linear-gradient(160deg,#c3aef5 0%,#6b4bb8 55%,#1a1426 100%);--num:rgba(255,255,255,.75)">
+      <div class="card-top">
+        <img class="icon" src="icons/sgstudy.png" alt="SG対策AI" loading="lazy">
+      </div>
+      <div class="card-body">
+        <h3>SG対策AI<small>情報セキュリティマネジメント</small></h3>
+        <p>科目A449問を5問ずつ。全問に解説、用語集は784語。</p>
+        <p class="meta">iPhone　近日公開予定</p>
+      </div>
+    </article>
+
+    </div>
+  </section>
+
+  <section class="group" id="history" aria-labelledby="history-title">
+    <h2 class="group-title" id="history-title">歴史をAIに聞く</h2>
+    <div class="grid">
 
     <article class="card" data-status="live" style="--g:linear-gradient(170deg,#1b2650 0%,#6a4a5a 55%,#e3a45a 100%);--num:rgba(255,255,255,.75)">
       <div class="card-top">
         <img class="icon" src="icons/odyssey.png" alt="オデュッセイアAI" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6815578835" target="_blank" rel="noopener">オデュッセイアAI</a></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6815578835" target="_blank" rel="noopener">オデュッセイアAI</a></h3>
         <p>オデュッセイアとギリシャ神話を、iPhoneの中のAIに聞ける。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6815578835" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
       </div>
@@ -243,7 +277,7 @@
         <img class="icon" src="icons/hidenaga.png" alt="豊臣秀長AI" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6815673288" target="_blank" rel="noopener">豊臣秀長AI</a></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6815673288" target="_blank" rel="noopener">豊臣秀長AI</a></h3>
         <p>秀吉の弟・豊臣秀長の生涯を、iPhoneの中のAIに聞ける。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6815673288" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
       </div>
@@ -254,29 +288,36 @@
         <img class="icon" src="icons/chushingura.png" alt="忠臣蔵AI" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6818746864" target="_blank" rel="noopener">忠臣蔵AI</a></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6818746864" target="_blank" rel="noopener">忠臣蔵AI</a></h3>
         <p>赤穂事件の史実と、芝居「忠臣蔵」の違いを、iPhoneの中のAIに聞ける。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6818746864" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
       </div>
     </article>
 
-    <article class="card" data-status="soon" style="--g:linear-gradient(170deg,#1a2744 0%,#7a5a5e 50%,#e39a6a 100%);--num:rgba(255,255,255,.75)">
+    <article class="card" data-status="live" style="--g:linear-gradient(170deg,#1a2744 0%,#7a5a5e 50%,#e39a6a 100%);--num:rgba(255,255,255,.75)">
       <div class="card-top">
         <img class="icon" src="icons/oguri.png" alt="小栗忠順AI" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="ai-chat/oguri/">小栗忠順AI</a></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6818902422" target="_blank" rel="noopener">小栗忠順AI</a></h3>
         <p>幕末の幕臣・小栗上野介の生涯を、iPhoneの中のAIに聞ける。</p>
-        <p class="meta">iPhone　12月27日公開予定</p>
+        <p class="meta"><a href="https://apps.apple.com/jp/app/id6818902422" target="_blank" rel="noopener">App Store ↗</a>iPhone・無料</p>
       </div>
     </article>
+
+    </div>
+  </section>
+
+  <section class="group" id="tools" aria-labelledby="tools-title">
+    <h2 class="group-title" id="tools-title">仕事・道具</h2>
+    <div class="grid">
 
     <article class="card" data-status="live" style="--g:linear-gradient(145deg,#d8d6cf 0%,#bccadd 35%,#4a78b8 100%)">
       <div class="card-top">
         <img class="icon" src="icons/yuhitsu.png" alt="右筆～AIメールソフト" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6799386029" target="_blank" rel="noopener">右筆～AIメールソフト</a><small>ゆうひつ</small></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6799386029" target="_blank" rel="noopener">右筆～AIメールソフト</a><small>ゆうひつ</small></h3>
         <p>AIが先に読んで、必要なメールだけを届ける。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6799386029" target="_blank" rel="noopener">App Store ↗</a>iPhone・iPad・Mac</p>
       </div>
@@ -287,7 +328,7 @@
         <img class="icon" src="icons/autask.png" alt="オータスク" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://apps.apple.com/jp/app/id6804318885" target="_blank" rel="noopener">オータスク</a></h2>
+        <h3><a href="https://apps.apple.com/jp/app/id6804318885" target="_blank" rel="noopener">オータスク</a></h3>
         <p>登録したタスクが、Googleカレンダーに自動で入る。</p>
         <p class="meta"><a href="https://apps.apple.com/jp/app/id6804318885" target="_blank" rel="noopener">App Store ↗</a>iPhone</p>
       </div>
@@ -298,7 +339,7 @@
         <img class="icon free" src="icons/ai-agent.png" alt="AIエージェント" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://github.com/takec02/ai-agent-mac" target="_blank" rel="noopener">AIエージェント</a></h2>
+        <h3><a href="https://github.com/takec02/ai-agent-mac" target="_blank" rel="noopener">AIエージェント</a></h3>
         <p>名前を呼ぶと応える、Macに常駐する音声AI。会話もMacの操作も検索もこなす。</p>
         <p class="meta"><a href="https://github.com/takec02/ai-agent-mac" target="_blank" rel="noopener">GitHub ↗</a>ソース公開・MIT</p>
       </div>
@@ -309,13 +350,16 @@
         <img class="icon free" src="icons/secscan.png" alt="secscan" loading="lazy">
       </div>
       <div class="card-body">
-        <h2><a href="https://github.com/takec02/secscan" target="_blank" rel="noopener">secscan</a></h2>
+        <h3><a href="https://github.com/takec02/secscan" target="_blank" rel="noopener">secscan</a></h3>
         <p>自分のサイトとアプリの穴を点検して、そのまま渡せる報告書にする。</p>
         <p class="meta"><a href="https://github.com/takec02/secscan" target="_blank" rel="noopener">GitHub ↗</a>ソース公開・MIT／Mac・Windows</p>
       </div>
     </article>
 
+    </div>
   </section>
+
+  </div>
 
   <footer class="footer">
     <span class="sign">takec02</span>
@@ -329,6 +373,6 @@
   </footer>
 
 </main>
-<script src="main.js"></script>
+<script src="main.js?v=2"></script>
 </body>
 </html>

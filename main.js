@@ -14,5 +14,10 @@ chips.forEach((chip) => {
     cards.forEach((card) => {
       card.hidden = f !== 'all' && card.dataset.status !== f;
     });
+    // 中身が空になったグループは、見出しと移動リンクごと隠す
+    document.querySelectorAll('.group').forEach((g) => {
+      g.hidden = !g.querySelector('.card:not([hidden])');
+      document.querySelector(`.jump a[href="#${g.id}"]`).hidden = g.hidden;
+    });
   });
 });
